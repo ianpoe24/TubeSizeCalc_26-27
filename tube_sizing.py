@@ -15,7 +15,7 @@ import pandas as pd
 # ==============================================================================
 # 1. USER CONFIGURATION
 # ==============================================================================
-DATA_DIR = Path("./ansys_exports")  # Folder containing your .xls files
+DATA_DIR = Path("./exports")  # Folder containing your .xls files
 
 TUBES = [
     "TopTube",
